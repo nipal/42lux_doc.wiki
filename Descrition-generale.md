@@ -30,30 +30,52 @@
 | microcontroler  |   |   |   |
 |   |   |   |   |
 
-|   |   |   |   |
-|---|---|---|---|
+***
 
-|...............   et la?    ............... |
-|---|
+### addressage DMX
 
-| 01  | 02  | 03  | 04  |
-|---|---|---|---|
-| debut  |  on avanvence |  on y est presque | DONE  |
+...
+### tram DMX
 
-shema/image protocole art-net
-calcule dimentionement du reseaux
+![trame dmx part 1](https://imgdb.net/images/6367.png)
+![trame dmx part 2](https://imgdb.net/images/6368.png)
 
-shema/image protocole DMX
-calcule / exemple de la trame
+toute la sequence d'initialisation de la trame dmx fait donc 38 bits:
 
-tram dmx d'initialisation <--- demander a Kantum
+|Break |MAB|start bit|octet nul|bits de stop|MTBF|
+|---   |---|---      |---      |---         |--- |
+| 22   | 2 |   1     | 8       |   2        |  1 |
 
-mail Mr chuteaux. 
+puis chaque channel fait 12 bit:
 
+|Start Bit |data |bits de stop|MTBF|
+|---       |---  |---         |--- |
+|   1      | 8   |   2        |  1 |
+
+Nous avons 4 channel de 8 bits par led. Donc dans un univers nous metterons 50 led ce qui donne:
+> 38bit(initialiation)  + 50 led * 4 chanel * 12bit(data) = 638 bits par frame
+
+***
+
+### tram art-net
+
+***
+
+### programation/parmetrage des switch reseaux
+
+***
+
+
+***
 
 ### biblio :
-[les switch peuvent etre une interface de vitesse entre une entré rapide et plusieurs sortie lente](https://networkengineering.stackexchange.com/questions/28810/switching-mix-of-ethernet-speeds)
-[presentation des differentes categorie de switch et leurs fonctionalité/utilité respective](https://www.cisco.com/c/en/us/solutions/small-business/resource-center/networking/understanding-the-different-types-of-network-switches.html)
+projet:
+* [les switch peuvent etre une interface de vitesse entre une entré rapide et plusieurs sortie lente](https://networkengineering.stackexchange.com/questions/28810/switching-mix-of-ethernet-speeds)
+* [presentation des differentes categorie de switch et leurs fonctionalité/utilité respective](https://www.cisco.com/c/en/us/solutions/small-business/resource-center/networking/understanding-the-different-types-of-network-switches.html)
+* [doc d'intro pour les tram dmx](https://www.erm-automatismes.com/d0000C5-presentation-du-bus-dmx.pdf)
+* [autre doc sur le dmx](https://www.lelectronique.com/ressource/dossier/le-protocole-dmx512-9.html)
+[annalyse d'une trame artnet](http://bac.sen.avp.st-gab.over-blog.com/article-analyse-de-la-trame-artnet-98857585.html)
 
-
-[generateur de tableau en markdown](https://www.tablesgenerator.com/markdown_tables#)
+documentation:
+* [generateur de tableau en markdown](https://www.tablesgenerator.com/markdown_tables#)
+* [hebergement d'image](https://fr.imgbb.com/)
