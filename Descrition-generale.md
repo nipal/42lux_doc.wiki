@@ -75,6 +75,7 @@ projet:
 * [doc d'intro pour les tram dmx](https://www.erm-automatismes.com/d0000C5-presentation-du-bus-dmx.pdf)
 * [autre doc sur le dmx](https://www.lelectronique.com/ressource/dossier/le-protocole-dmx512-9.html)
 [annalyse d'une trame artnet](http://bac.sen.avp.st-gab.over-blog.com/article-analyse-de-la-trame-artnet-98857585.html)
+* [specification de l'art-net](http://artisticlicence.com/WebSiteMaster/User%20Guides/art-net.pdf)
 
 documentation:
 * [generateur de tableau en markdown](https://www.tablesgenerator.com/markdown_tables#)
