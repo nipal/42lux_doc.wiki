@@ -14,3 +14,46 @@
 | puissance lux de 1 led | ?? |
 | puissance W de 1 led | 1 W |
 |  |  |
+
+### composants:
+| fonction | reference |  performance  | nombres |
+|---|---|---|---|
+| led 1  |   |   |   |
+| led 2  |   |   |   |
+| serveur  |   |   |   |
+| switch  |   |   |   |
+| structure  |   |   |   |
+|   |   |   |   |
+| ...  | ...  | ...  | ...  |
+|   |   |   |   |
+| boitier alimentation  |   |   |   |
+| microcontroler  |   |   |   |
+|   |   |   |   |
+
+|   |   |   |   |
+|---|---|---|---|
+
+|...............   et la?    ............... |
+|---|
+
+| 01  | 02  | 03  | 04  |
+|---|---|---|---|
+| debut  |  on avanvence |  on y est presque | DONE  |
+
+shema/image protocole art-net
+calcule dimentionement du reseaux
+
+shema/image protocole DMX
+calcule / exemple de la trame
+
+tram dmx d'initialisation <--- demander a Kantum
+
+mail Mr chuteaux. 
+
+
+### biblio :
+[les switch peuvent etre une interface de vitesse entre une entré rapide et plusieurs sortie lente](https://networkengineering.stackexchange.com/questions/28810/switching-mix-of-ethernet-speeds)
+[presentation des differentes categorie de switch et leurs fonctionalité/utilité respective](https://www.cisco.com/c/en/us/solutions/small-business/resource-center/networking/understanding-the-different-types-of-network-switches.html)
+
+
+[generateur de tableau en markdown](https://www.tablesgenerator.com/markdown_tables#)
