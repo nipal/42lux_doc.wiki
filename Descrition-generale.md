@@ -4,15 +4,15 @@
 
 ### caractéristique globale :
 
-| caractéristique | valeur |
+| Caractéristique | Valeur |
 |--- |---|
-| fréquence de rafraichissement | 111 Hz |
-| espacement des leds | 10 cm |
-| dimensions hauteur | 10 m |
-| dimensions longueur | 140 m |
-| nombre de leds | 140 000 |
-| puissance lux de 1 led | ?? |
-| puissance W de 1 led | 0.92W ou 1.85|
+| Fréquence de rafraîchissement | 111 Hz |
+| Espacement des leds | 10 cm |
+| Dimensions hauteur | 10 m |
+| Dimensions longueur | 140 m |
+| Nombre de leds | 140 000 |
+| Puissance lux de 1 led | ?? |
+| Puissance W de 1 led | 0.92W ou 1.85|
 |  |  |
 
 ### composants:
@@ -52,8 +52,16 @@ puis chaque channel fait 12 bit:
 |---       |---  |---         |--- |
 |   1      | 8   |   2        |  1 |
 
-Nous avons 4 channel de 8 bits par led. Donc dans un univers nous mettrons 50 leds ce qui donne:
-> 38bit(initialisation)  + 50 leda * 4 channel * 12bit(data) = 638 bits par frame
+Nous avons 4 channel de 8 bits par led (RVB + White). Donc, dans un univers, nous mettrons 50 leds ce qui donne :
+> 38bit(initialisation)  + 50 led * 4 channel * 12bit(data) = 638 bits par frame pour 1 univers
+`
+toto(){
+    Hello = 0
+    toto = prout = true
+}
+`
+
+
 
 ***
 
@@ -83,3 +91,4 @@ documentation:
 
 Outils :
 * [Correcteur orthographique](http://www.reverso.net/orthographe/correcteur-francais)
+* [Correcteur orgthographe + grammaire + ponctuation](https://www.scribens.fr/)
