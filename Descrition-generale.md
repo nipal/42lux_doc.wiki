@@ -54,12 +54,6 @@ puis chaque channel fait 12 bit:
 
 Nous avons 4 channel de 8 bits par led (RVB + White). Donc, dans un univers, nous mettrons 50 leds ce qui donne :
 > 38bit(initialisation)  + 50 led * 4 channel * 12bit(data) = 638 bits par frame pour 1 univers
-`
-toto(){
-    Hello = 0
-    toto = prout = true
-}
-`
 
 
 
