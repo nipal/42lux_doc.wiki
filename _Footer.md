@@ -1,8 +1,8 @@
-# ceci est un footeur
+# Ceci est un footer
 
-* on
-* peut
-* faire
-* des
-* truc
+* On
+* Peut
+* Faire
+* Des
+* Trucs
 
