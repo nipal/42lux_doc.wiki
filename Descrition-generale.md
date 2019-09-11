@@ -1,8 +1,8 @@
-### Description :
+# Description :
 
 42lux est un système capable d'afficher un flux d'image sur un mur de LEDs autour de 42. Le système devra également récupérer des inputs de téléphone via le wifi (potentiellement plusieurs en même temps). Le système fera tourner un ensemble minimaliste de librairies type SDL2 pour exécuter des jeux. Le système pourra également jouer une vidéo. Dans l’idéal, il rediffuserait un flux audio via le wifi sur des téléphones.
 
-### caractéristique globale :
+## Caractéristique globale :
 
 | Caractéristique | Valeur |
 |--- |---|
@@ -15,8 +15,8 @@
 | Puissance W de 1 led | 0.92W ou 1.85|
 |  |  |
 
-### composants:
-| fonction | référence |  performance  | nombres |
+## Composants:
+| Fonction | Référence |  Performance  | Nombres |
 |---|---|---|---|
 | led 1  |   |   |   |
 | led 2  |   |   |   |
@@ -26,27 +26,27 @@
 |   |   |   |   |
 | ...  | ...  | ...  | ...  |
 |   |   |   |   |
-| boitier alimentation  |   |   |   |
-| microcontroler  |   |   |   |
+| Boitier d'alimentation  |   |   |   |
+| Microcontrôleur  |   |   |   |
 |   |   |   |   |
 
 ***
 
-### adressage DMX
+# adressage DMX des LED:
 
 ...
-### tram DMX
+# tram DMX
 
 ![trame DMX part 1](https://imgdb.net/images/6367.png)
 ![trame DMX part 2](https://imgdb.net/images/6368.png)
 
-toute la séquence d'initialisation de la trame DMX fait donc 38 bits:
+Toute la séquence d'initialisation de la trame DMX fait donc 38 bits:
 
 |Break |MAB|start bit|octet nul|bits de stop|MTBF|
 |---   |---|---      |---      |---         |--- |
 | 22   | 2 |   1     | 8       |   2        |  1 |
 
-puis chaque channel fait 12 bit:
+Puis chaque channel fait 12 bit:
 
 |Start Bit |data |bits de stop|MTBF|
 |---       |---  |---         |--- |
@@ -59,18 +59,25 @@ Nous avons 4 channel de 8 bits par led (RVB + White). Donc, dans un univers, nou
 
 ***
 
-### trame art-net
+# trame art-net
 
 ***
 
-### programmation/paramétrage des switch réseaux
+# programmation/paramétrage des switch réseaux
+
+***
+# Dimensionnements:
+
+## Electrique:
+* led:
+* boitier ethernet->DMX
+* switch
+
+L=> [tableau] |composant|nombre| volt|ampere|puissance unitaire|puissance total|
 
 ***
 
-
-***
-
-### biblio :
+# biblio :
 projet:
 * [les switch peuvent être une interface de vitesse entre une entré rapide et plusieurs sortie lente](https://networkengineering.stackexchange.com/questions/28810/switching-mix-of-ethernet-speeds)
 * [présentation des différentes catégories de switch et leurs fonctionnalités/utilités respective](https://www.cisco.com/c/en/us/solutions/small-business/resource-center/networking/understanding-the-different-types-of-network-switches.html)
