@@ -1,10 +1,10 @@
 ### OOOh la belle side bar OGC
 
-`ok alors finalement enfait t'avu
+`Ok alors finalement en fait t'as vu
 je crois bien que
-les citation de code multi ligne
+les citation de code multis lignes
 ...
-voila =O`
+voilà =O`
 
 
 uhl=== = 
