@@ -28,4 +28,6 @@ L'écran fait 140 m de long et 10 mètres de haut.
  <== taille/largeur des câbles 24 V DC.
   L-> on donne la taille qui correspond aux critères établi 
 
+Finalement j'ai vue sur "materielelectrique.com" que le ratio entre surface de section du cable et prix sont relativement constant. En gros le prix du cable et quasiement que indexer sur le poid du metal
+
  <== les transformateurs : combien quel (puissance) ou
