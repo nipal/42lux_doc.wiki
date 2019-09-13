@@ -16,3 +16,6 @@ Le système récupèrera une ou plusieurs inputs de téléphone via le Wi-Fi et,
 | Puissance lux de 1 LED | ? |
 | Puissance W de 1 LED | 0.92W ou 1.85|
 |  |  |
+
+## structure des element
+![bock diagrame](https://i.ibb.co/p0sh12X/shema-fonctionement-42lux-3.jpg)
