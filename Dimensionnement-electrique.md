@@ -11,15 +11,21 @@ calcul des unités :
 |objet                    |unités   |consommation unitaire|consommation totale|
 |---                      |---      |---                  |---                |
 | LED                     | 160 000 | 1.6 W               | 256 000 W         |
-| boitier Ethernet => DMX | 400     | 1.3 W               | 256 000 W         |
-| Switch                  | 20      | 13 W                | 256 000 W         |
-| serveur                 | 1       | 1000 W              | 256 000 W         |
+| boitier Ethernet => DMX | 400     | 1.3 W               | 500 W             |
+| Switch                  | 20      | 13 W                | 260 W             |
+| serveur                 | 1       | 1000 W              | 1000 W            |
 
- 
+Les LED représente 99.93 % de l'énergie utiliser. Donc le reste sur le plan énergétique sera négligeable.
 
+Pour dimensionner le nombre et la taille des câbles, il faut connaitre la résistance des câble ainsi que la quantité de courant qui le travers(Ampère) ainsi qu'une perte de tension acceptable.
 
+##geometrie de la structure:
 
-On va décrire la consommation de chaque partie
-là on va un peut dénombre les objet
-boume on compare, LED power.
+L'écran fait 140 m de long et 10 mètres de haut.
 
+ <== taille/nombre/longueur/largeur des câbles 230 V AC.
+  L-> on donne la taille qui correspond aux critères établi 
+ <== taille/largeur des câbles 24 V DC.
+  L-> on donne la taille qui correspond aux critères établi 
+
+ <== les transformateurs : combien quel (puissance) ou
