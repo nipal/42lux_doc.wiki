@@ -9,13 +9,13 @@ Le système récupèrera une ou plusieurs inputs de téléphone via le Wi-Fi et,
 | Caractéristique | Valeur |
 |--- |---|
 | Fréquence de rafraîchissement | 111 Hz |
-| Espacement des LEDs | 10 cm |
+| Espacement des LED | 10 cm |
 | Hauteur | 10 m |
 | Longueur | 140 m |
-| Nombre de LEDs | 140 000 |
+| Nombre de LED | 140 000 |
 | Puissance lux de 1 LED | ? |
-| Puissance W de 1 LED | 0.92W ou 1.85|
+| Puissance W de 1 LED | 0.92 W ou 1.85|
 |  |  |
 
-## structure des element
+## structure des éléments
 ![bock diagrame](https://i.ibb.co/crBnFJQ/shema-fonctionement-42lux.jpg)
