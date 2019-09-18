@@ -1,20 +1,4 @@
-### OOOh la belle side bar OGC
+* [Description](https://github.com/nipal/42lux_doc/wiki)
+* [Dimentionement electrique](https://github.com/nipal/42lux_doc/wiki/Dimensionnement-electrique)
 
-`Ok alors finalement en fait t'as vu
-je crois bien que
-les citation de code multis lignes
-...
-voilà =O`
-
-
-uhl=== = 
-
-
-**
-
-
-*_++image::o[o]++_*
-
-uo
-ooook
 
